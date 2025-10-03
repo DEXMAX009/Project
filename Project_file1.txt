@@ -5,3 +5,8 @@ if a < 0:
     print("Number is negative")
 if a == 0:
     print("Number is zero")
+
+#append(5)
+#insert(0, 5)
+#pop()
+#pop(0)
